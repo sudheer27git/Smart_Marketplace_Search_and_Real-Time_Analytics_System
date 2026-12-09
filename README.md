@@ -47,3 +47,4 @@ Base URL: `http://localhost:5000/api`
 ## Important scope notes
 
 See `docs/ALGORITHM_IMPLEMENTATION_AND_LIMITATIONS.md` for implementation details. Hardware-counter values are not fabricated; JavaScript timing is only a runtime proxy. Approximate structures report measured error on the supplied fixture. Guided traces are identified as traces rather than production implementations. The prototype does not include payment processing, actual customer data, paid APIs or production deployment, as these are outside the supplied project scope.
+# Smart_Marketplace_Search_and_Real-Time_Analytics_System
