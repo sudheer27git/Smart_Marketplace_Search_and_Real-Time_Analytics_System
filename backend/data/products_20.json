@@ -1,0 +1,182 @@
+[
+  {
+    "id": "P0001",
+    "title": "Aster Laptop Model 0001",
+    "description": "laptop lightweight product for travel use",
+    "category": "Laptop",
+    "price_inr": 66500,
+    "stock": 0,
+    "version": 1
+  },
+  {
+    "id": "P0002",
+    "title": "Orion Monitor Model 0002",
+    "description": "monitor portable product for programming use",
+    "category": "Monitor",
+    "price_inr": 26000,
+    "stock": 0,
+    "version": 1
+  },
+  {
+    "id": "P0003",
+    "title": "Aster Laptop Model 0003",
+    "description": "laptop performance product for programming use",
+    "category": "Laptop",
+    "price_inr": 10500,
+    "stock": 8,
+    "version": 1
+  },
+  {
+    "id": "P0004",
+    "title": "Nova Laptop Model 0004",
+    "description": "laptop lightweight product for study use",
+    "category": "Laptop",
+    "price_inr": 32500,
+    "stock": 8,
+    "version": 1
+  },
+  {
+    "id": "P0005",
+    "title": "Vertex Laptop Model 0005",
+    "description": "laptop wireless product for gaming use",
+    "category": "Laptop",
+    "price_inr": 60000,
+    "stock": 1,
+    "version": 1
+  },
+  {
+    "id": "P0006",
+    "title": "Aster Laptop Model 0006",
+    "description": "laptop portable product for programming use",
+    "category": "Laptop",
+    "price_inr": 17500,
+    "stock": 8,
+    "version": 1
+  },
+  {
+    "id": "P0007",
+    "title": "Kite Monitor Model 0007",
+    "description": "monitor portable product for travel use",
+    "category": "Monitor",
+    "price_inr": 70500,
+    "stock": 1,
+    "version": 1
+  },
+  {
+    "id": "P0008",
+    "title": "Kite Tablet Model 0008",
+    "description": "tablet wireless product for travel use",
+    "category": "Tablet",
+    "price_inr": 30000,
+    "stock": 1,
+    "version": 1
+  },
+  {
+    "id": "P0009",
+    "title": "Aster Mobile Model 0009",
+    "description": "mobile portable product for office use",
+    "category": "Mobile",
+    "price_inr": 101500,
+    "stock": 1,
+    "version": 1
+  },
+  {
+    "id": "P0010",
+    "title": "Orion Mobile Model 0010",
+    "description": "mobile wireless product for office use",
+    "category": "Mobile",
+    "price_inr": 29500,
+    "stock": 1,
+    "version": 1
+  },
+  {
+    "id": "P0011",
+    "title": "Orion Mobile Model 0011",
+    "description": "mobile high resolution product for travel use",
+    "category": "Mobile",
+    "price_inr": 35500,
+    "stock": 2,
+    "version": 1
+  },
+  {
+    "id": "P0012",
+    "title": "Nova Accessory Model 0012",
+    "description": "accessory lightweight product for study use",
+    "category": "Accessory",
+    "price_inr": 57000,
+    "stock": 2,
+    "version": 1
+  },
+  {
+    "id": "P0013",
+    "title": "Kite Mobile Model 0013",
+    "description": "mobile high resolution product for office use",
+    "category": "Mobile",
+    "price_inr": 83500,
+    "stock": 0,
+    "version": 1
+  },
+  {
+    "id": "P0014",
+    "title": "Vertex Mobile Model 0014",
+    "description": "mobile lightweight product for study use",
+    "category": "Mobile",
+    "price_inr": 70000,
+    "stock": 2,
+    "version": 1
+  },
+  {
+    "id": "P0015",
+    "title": "Vertex Mobile Model 0015",
+    "description": "mobile performance product for study use",
+    "category": "Mobile",
+    "price_inr": 34000,
+    "stock": 2,
+    "version": 1
+  },
+  {
+    "id": "P0016",
+    "title": "Orion Laptop Model 0016",
+    "description": "laptop lightweight product for travel use",
+    "category": "Laptop",
+    "price_inr": 19000,
+    "stock": 5,
+    "version": 1
+  },
+  {
+    "id": "P0017",
+    "title": "Nova Mobile Model 0017",
+    "description": "mobile lightweight product for office use",
+    "category": "Mobile",
+    "price_inr": 78500,
+    "stock": 12,
+    "version": 1
+  },
+  {
+    "id": "P0018",
+    "title": "Aster Accessory Model 0018",
+    "description": "accessory performance product for programming use",
+    "category": "Accessory",
+    "price_inr": 42500,
+    "stock": 5,
+    "version": 1
+  },
+  {
+    "id": "P0019",
+    "title": "Orion Mobile Model 0019",
+    "description": "mobile portable product for study use",
+    "category": "Mobile",
+    "price_inr": 51000,
+    "stock": 2,
+    "version": 1
+  },
+  {
+    "id": "P0020",
+    "title": "Nova Accessory Model 0020",
+    "description": "accessory lightweight product for travel use",
+    "category": "Accessory",
+    "price_inr": 51000,
+    "stock": 12,
+    "version": 1
+  }
+]

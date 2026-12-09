@@ -1,0 +1,702 @@
+[
+  {
+    "event_id": "E0001",
+    "timestamp": "2026-01-01T00:00:00",
+    "event_type": "view",
+    "product_id": "P0028",
+    "anonymous_user_id": "U0044"
+  },
+  {
+    "event_id": "E0002",
+    "timestamp": "2026-01-01T01:00:00",
+    "event_type": "purchase",
+    "product_id": "P0078",
+    "anonymous_user_id": "U0024"
+  },
+  {
+    "event_id": "E0003",
+    "timestamp": "2026-01-01T02:00:00",
+    "event_type": "view",
+    "product_id": "P0031",
+    "anonymous_user_id": "U0040"
+  },
+  {
+    "event_id": "E0004",
+    "timestamp": "2026-01-01T03:00:00",
+    "event_type": "view",
+    "product_id": "P0052",
+    "anonymous_user_id": "U0030"
+  },
+  {
+    "event_id": "E0005",
+    "timestamp": "2026-01-01T04:00:00",
+    "event_type": "search",
+    "product_id": "P0032",
+    "anonymous_user_id": "U0019"
+  },
+  {
+    "event_id": "E0006",
+    "timestamp": "2026-01-01T05:00:00",
+    "event_type": "search",
+    "product_id": "P0020",
+    "anonymous_user_id": "U0037"
+  },
+  {
+    "event_id": "E0007",
+    "timestamp": "2026-01-01T06:00:00",
+    "event_type": "search",
+    "product_id": "P0015",
+    "anonymous_user_id": "U0033"
+  },
+  {
+    "event_id": "E0008",
+    "timestamp": "2026-01-01T07:00:00",
+    "event_type": "view",
+    "product_id": "P0037",
+    "anonymous_user_id": "U0005"
+  },
+  {
+    "event_id": "E0009",
+    "timestamp": "2026-01-01T08:00:00",
+    "event_type": "view",
+    "product_id": "P0084",
+    "anonymous_user_id": "U0011"
+  },
+  {
+    "event_id": "E0010",
+    "timestamp": "2026-01-01T09:00:00",
+    "event_type": "search",
+    "product_id": "P0045",
+    "anonymous_user_id": "U0038"
+  },
+  {
+    "event_id": "E0011",
+    "timestamp": "2026-01-01T10:00:00",
+    "event_type": "search",
+    "product_id": "P0039",
+    "anonymous_user_id": "U0009"
+  },
+  {
+    "event_id": "E0012",
+    "timestamp": "2026-01-01T11:00:00",
+    "event_type": "search",
+    "product_id": "P0044",
+    "anonymous_user_id": "U0006"
+  },
+  {
+    "event_id": "E0013",
+    "timestamp": "2026-01-01T12:00:00",
+    "event_type": "purchase",
+    "product_id": "P0019",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0014",
+    "timestamp": "2026-01-01T13:00:00",
+    "event_type": "purchase",
+    "product_id": "P0095",
+    "anonymous_user_id": "U0040"
+  },
+  {
+    "event_id": "E0015",
+    "timestamp": "2026-01-01T14:00:00",
+    "event_type": "view",
+    "product_id": "P0082",
+    "anonymous_user_id": "U0014"
+  },
+  {
+    "event_id": "E0016",
+    "timestamp": "2026-01-01T15:00:00",
+    "event_type": "purchase",
+    "product_id": "P0055",
+    "anonymous_user_id": "U0041"
+  },
+  {
+    "event_id": "E0017",
+    "timestamp": "2026-01-01T16:00:00",
+    "event_type": "search",
+    "product_id": "P0020",
+    "anonymous_user_id": "U0016"
+  },
+  {
+    "event_id": "E0018",
+    "timestamp": "2026-01-01T17:00:00",
+    "event_type": "view",
+    "product_id": "P0093",
+    "anonymous_user_id": "U0003"
+  },
+  {
+    "event_id": "E0019",
+    "timestamp": "2026-01-01T18:00:00",
+    "event_type": "view",
+    "product_id": "P0031",
+    "anonymous_user_id": "U0028"
+  },
+  {
+    "event_id": "E0020",
+    "timestamp": "2026-01-01T19:00:00",
+    "event_type": "purchase",
+    "product_id": "P0024",
+    "anonymous_user_id": "U0044"
+  },
+  {
+    "event_id": "E0021",
+    "timestamp": "2026-01-01T20:00:00",
+    "event_type": "search",
+    "product_id": "P0052",
+    "anonymous_user_id": "U0030"
+  },
+  {
+    "event_id": "E0022",
+    "timestamp": "2026-01-01T21:00:00",
+    "event_type": "search",
+    "product_id": "P0002",
+    "anonymous_user_id": "U0030"
+  },
+  {
+    "event_id": "E0023",
+    "timestamp": "2026-01-01T22:00:00",
+    "event_type": "view",
+    "product_id": "P0033",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0024",
+    "timestamp": "2026-01-01T23:00:00",
+    "event_type": "view",
+    "product_id": "P0050",
+    "anonymous_user_id": "U0005"
+  },
+  {
+    "event_id": "E0025",
+    "timestamp": "2026-01-02T00:00:00",
+    "event_type": "search",
+    "product_id": "P0028",
+    "anonymous_user_id": "U0024"
+  },
+  {
+    "event_id": "E0026",
+    "timestamp": "2026-01-02T01:00:00",
+    "event_type": "search",
+    "product_id": "P0026",
+    "anonymous_user_id": "U0025"
+  },
+  {
+    "event_id": "E0027",
+    "timestamp": "2026-01-02T02:00:00",
+    "event_type": "purchase",
+    "product_id": "P0071",
+    "anonymous_user_id": "U0033"
+  },
+  {
+    "event_id": "E0028",
+    "timestamp": "2026-01-02T03:00:00",
+    "event_type": "view",
+    "product_id": "P0043",
+    "anonymous_user_id": "U0038"
+  },
+  {
+    "event_id": "E0029",
+    "timestamp": "2026-01-02T04:00:00",
+    "event_type": "view",
+    "product_id": "P0058",
+    "anonymous_user_id": "U0021"
+  },
+  {
+    "event_id": "E0030",
+    "timestamp": "2026-01-02T05:00:00",
+    "event_type": "search",
+    "product_id": "P0006",
+    "anonymous_user_id": "U0001"
+  },
+  {
+    "event_id": "E0031",
+    "timestamp": "2026-01-02T06:00:00",
+    "event_type": "view",
+    "product_id": "P0052",
+    "anonymous_user_id": "U0008"
+  },
+  {
+    "event_id": "E0032",
+    "timestamp": "2026-01-02T07:00:00",
+    "event_type": "view",
+    "product_id": "P0083",
+    "anonymous_user_id": "U0027"
+  },
+  {
+    "event_id": "E0033",
+    "timestamp": "2026-01-02T08:00:00",
+    "event_type": "view",
+    "product_id": "P0065",
+    "anonymous_user_id": "U0042"
+  },
+  {
+    "event_id": "E0034",
+    "timestamp": "2026-01-02T09:00:00",
+    "event_type": "view",
+    "product_id": "P0005",
+    "anonymous_user_id": "U0015"
+  },
+  {
+    "event_id": "E0035",
+    "timestamp": "2026-01-02T10:00:00",
+    "event_type": "search",
+    "product_id": "P0062",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0036",
+    "timestamp": "2026-01-02T11:00:00",
+    "event_type": "search",
+    "product_id": "P0063",
+    "anonymous_user_id": "U0029"
+  },
+  {
+    "event_id": "E0037",
+    "timestamp": "2026-01-02T12:00:00",
+    "event_type": "purchase",
+    "product_id": "P0062",
+    "anonymous_user_id": "U0022"
+  },
+  {
+    "event_id": "E0038",
+    "timestamp": "2026-01-02T13:00:00",
+    "event_type": "view",
+    "product_id": "P0074",
+    "anonymous_user_id": "U0022"
+  },
+  {
+    "event_id": "E0039",
+    "timestamp": "2026-01-02T14:00:00",
+    "event_type": "purchase",
+    "product_id": "P0051",
+    "anonymous_user_id": "U0016"
+  },
+  {
+    "event_id": "E0040",
+    "timestamp": "2026-01-02T15:00:00",
+    "event_type": "purchase",
+    "product_id": "P0063",
+    "anonymous_user_id": "U0033"
+  },
+  {
+    "event_id": "E0041",
+    "timestamp": "2026-01-02T16:00:00",
+    "event_type": "purchase",
+    "product_id": "P0062",
+    "anonymous_user_id": "U0014"
+  },
+  {
+    "event_id": "E0042",
+    "timestamp": "2026-01-02T17:00:00",
+    "event_type": "purchase",
+    "product_id": "P0047",
+    "anonymous_user_id": "U0031"
+  },
+  {
+    "event_id": "E0043",
+    "timestamp": "2026-01-02T18:00:00",
+    "event_type": "search",
+    "product_id": "P0002",
+    "anonymous_user_id": "U0017"
+  },
+  {
+    "event_id": "E0044",
+    "timestamp": "2026-01-02T19:00:00",
+    "event_type": "purchase",
+    "product_id": "P0053",
+    "anonymous_user_id": "U0019"
+  },
+  {
+    "event_id": "E0045",
+    "timestamp": "2026-01-02T20:00:00",
+    "event_type": "view",
+    "product_id": "P0076",
+    "anonymous_user_id": "U0008"
+  },
+  {
+    "event_id": "E0046",
+    "timestamp": "2026-01-02T21:00:00",
+    "event_type": "search",
+    "product_id": "P0074",
+    "anonymous_user_id": "U0020"
+  },
+  {
+    "event_id": "E0047",
+    "timestamp": "2026-01-02T22:00:00",
+    "event_type": "search",
+    "product_id": "P0017",
+    "anonymous_user_id": "U0019"
+  },
+  {
+    "event_id": "E0048",
+    "timestamp": "2026-01-02T23:00:00",
+    "event_type": "purchase",
+    "product_id": "P0029",
+    "anonymous_user_id": "U0043"
+  },
+  {
+    "event_id": "E0049",
+    "timestamp": "2026-01-03T00:00:00",
+    "event_type": "purchase",
+    "product_id": "P0012",
+    "anonymous_user_id": "U0011"
+  },
+  {
+    "event_id": "E0050",
+    "timestamp": "2026-01-03T01:00:00",
+    "event_type": "purchase",
+    "product_id": "P0030",
+    "anonymous_user_id": "U0017"
+  },
+  {
+    "event_id": "E0051",
+    "timestamp": "2026-01-03T02:00:00",
+    "event_type": "view",
+    "product_id": "P0067",
+    "anonymous_user_id": "U0042"
+  },
+  {
+    "event_id": "E0052",
+    "timestamp": "2026-01-03T03:00:00",
+    "event_type": "search",
+    "product_id": "P0002",
+    "anonymous_user_id": "U0021"
+  },
+  {
+    "event_id": "E0053",
+    "timestamp": "2026-01-03T04:00:00",
+    "event_type": "search",
+    "product_id": "P0083",
+    "anonymous_user_id": "U0027"
+  },
+  {
+    "event_id": "E0054",
+    "timestamp": "2026-01-03T05:00:00",
+    "event_type": "search",
+    "product_id": "P0097",
+    "anonymous_user_id": "U0022"
+  },
+  {
+    "event_id": "E0055",
+    "timestamp": "2026-01-03T06:00:00",
+    "event_type": "view",
+    "product_id": "P0045",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0056",
+    "timestamp": "2026-01-03T07:00:00",
+    "event_type": "purchase",
+    "product_id": "P0044",
+    "anonymous_user_id": "U0029"
+  },
+  {
+    "event_id": "E0057",
+    "timestamp": "2026-01-03T08:00:00",
+    "event_type": "purchase",
+    "product_id": "P0033",
+    "anonymous_user_id": "U0018"
+  },
+  {
+    "event_id": "E0058",
+    "timestamp": "2026-01-03T09:00:00",
+    "event_type": "search",
+    "product_id": "P0055",
+    "anonymous_user_id": "U0004"
+  },
+  {
+    "event_id": "E0059",
+    "timestamp": "2026-01-03T10:00:00",
+    "event_type": "search",
+    "product_id": "P0028",
+    "anonymous_user_id": "U0014"
+  },
+  {
+    "event_id": "E0060",
+    "timestamp": "2026-01-03T11:00:00",
+    "event_type": "purchase",
+    "product_id": "P0041",
+    "anonymous_user_id": "U0013"
+  },
+  {
+    "event_id": "E0061",
+    "timestamp": "2026-01-03T12:00:00",
+    "event_type": "view",
+    "product_id": "P0037",
+    "anonymous_user_id": "U0034"
+  },
+  {
+    "event_id": "E0062",
+    "timestamp": "2026-01-03T13:00:00",
+    "event_type": "view",
+    "product_id": "P0040",
+    "anonymous_user_id": "U0011"
+  },
+  {
+    "event_id": "E0063",
+    "timestamp": "2026-01-03T14:00:00",
+    "event_type": "search",
+    "product_id": "P0080",
+    "anonymous_user_id": "U0007"
+  },
+  {
+    "event_id": "E0064",
+    "timestamp": "2026-01-03T15:00:00",
+    "event_type": "search",
+    "product_id": "P0020",
+    "anonymous_user_id": "U0019"
+  },
+  {
+    "event_id": "E0065",
+    "timestamp": "2026-01-03T16:00:00",
+    "event_type": "search",
+    "product_id": "P0050",
+    "anonymous_user_id": "U0003"
+  },
+  {
+    "event_id": "E0066",
+    "timestamp": "2026-01-03T17:00:00",
+    "event_type": "view",
+    "product_id": "P0084",
+    "anonymous_user_id": "U0034"
+  },
+  {
+    "event_id": "E0067",
+    "timestamp": "2026-01-03T18:00:00",
+    "event_type": "search",
+    "product_id": "P0004",
+    "anonymous_user_id": "U0044"
+  },
+  {
+    "event_id": "E0068",
+    "timestamp": "2026-01-03T19:00:00",
+    "event_type": "view",
+    "product_id": "P0093",
+    "anonymous_user_id": "U0035"
+  },
+  {
+    "event_id": "E0069",
+    "timestamp": "2026-01-03T20:00:00",
+    "event_type": "view",
+    "product_id": "P0073",
+    "anonymous_user_id": "U0017"
+  },
+  {
+    "event_id": "E0070",
+    "timestamp": "2026-01-03T21:00:00",
+    "event_type": "view",
+    "product_id": "P0081",
+    "anonymous_user_id": "U0023"
+  },
+  {
+    "event_id": "E0071",
+    "timestamp": "2026-01-03T22:00:00",
+    "event_type": "purchase",
+    "product_id": "P0008",
+    "anonymous_user_id": "U0021"
+  },
+  {
+    "event_id": "E0072",
+    "timestamp": "2026-01-03T23:00:00",
+    "event_type": "search",
+    "product_id": "P0072",
+    "anonymous_user_id": "U0037"
+  },
+  {
+    "event_id": "E0073",
+    "timestamp": "2026-01-04T00:00:00",
+    "event_type": "purchase",
+    "product_id": "P0043",
+    "anonymous_user_id": "U0011"
+  },
+  {
+    "event_id": "E0074",
+    "timestamp": "2026-01-04T01:00:00",
+    "event_type": "search",
+    "product_id": "P0001",
+    "anonymous_user_id": "U0033"
+  },
+  {
+    "event_id": "E0075",
+    "timestamp": "2026-01-04T02:00:00",
+    "event_type": "purchase",
+    "product_id": "P0062",
+    "anonymous_user_id": "U0043"
+  },
+  {
+    "event_id": "E0076",
+    "timestamp": "2026-01-04T03:00:00",
+    "event_type": "search",
+    "product_id": "P0092",
+    "anonymous_user_id": "U0009"
+  },
+  {
+    "event_id": "E0077",
+    "timestamp": "2026-01-04T04:00:00",
+    "event_type": "view",
+    "product_id": "P0080",
+    "anonymous_user_id": "U0015"
+  },
+  {
+    "event_id": "E0078",
+    "timestamp": "2026-01-04T05:00:00",
+    "event_type": "purchase",
+    "product_id": "P0009",
+    "anonymous_user_id": "U0020"
+  },
+  {
+    "event_id": "E0079",
+    "timestamp": "2026-01-04T06:00:00",
+    "event_type": "view",
+    "product_id": "P0007",
+    "anonymous_user_id": "U0042"
+  },
+  {
+    "event_id": "E0080",
+    "timestamp": "2026-01-04T07:00:00",
+    "event_type": "view",
+    "product_id": "P0028",
+    "anonymous_user_id": "U0028"
+  },
+  {
+    "event_id": "E0081",
+    "timestamp": "2026-01-04T08:00:00",
+    "event_type": "view",
+    "product_id": "P0016",
+    "anonymous_user_id": "U0006"
+  },
+  {
+    "event_id": "E0082",
+    "timestamp": "2026-01-04T09:00:00",
+    "event_type": "view",
+    "product_id": "P0002",
+    "anonymous_user_id": "U0028"
+  },
+  {
+    "event_id": "E0083",
+    "timestamp": "2026-01-04T10:00:00",
+    "event_type": "search",
+    "product_id": "P0009",
+    "anonymous_user_id": "U0021"
+  },
+  {
+    "event_id": "E0084",
+    "timestamp": "2026-01-04T11:00:00",
+    "event_type": "search",
+    "product_id": "P0002",
+    "anonymous_user_id": "U0031"
+  },
+  {
+    "event_id": "E0085",
+    "timestamp": "2026-01-04T12:00:00",
+    "event_type": "view",
+    "product_id": "P0014",
+    "anonymous_user_id": "U0034"
+  },
+  {
+    "event_id": "E0086",
+    "timestamp": "2026-01-04T13:00:00",
+    "event_type": "purchase",
+    "product_id": "P0026",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0087",
+    "timestamp": "2026-01-04T14:00:00",
+    "event_type": "view",
+    "product_id": "P0083",
+    "anonymous_user_id": "U0045"
+  },
+  {
+    "event_id": "E0088",
+    "timestamp": "2026-01-04T15:00:00",
+    "event_type": "view",
+    "product_id": "P0037",
+    "anonymous_user_id": "U0024"
+  },
+  {
+    "event_id": "E0089",
+    "timestamp": "2026-01-04T16:00:00",
+    "event_type": "view",
+    "product_id": "P0012",
+    "anonymous_user_id": "U0006"
+  },
+  {
+    "event_id": "E0090",
+    "timestamp": "2026-01-04T17:00:00",
+    "event_type": "search",
+    "product_id": "P0080",
+    "anonymous_user_id": "U0023"
+  },
+  {
+    "event_id": "E0091",
+    "timestamp": "2026-01-04T18:00:00",
+    "event_type": "purchase",
+    "product_id": "P0071",
+    "anonymous_user_id": "U0016"
+  },
+  {
+    "event_id": "E0092",
+    "timestamp": "2026-01-04T19:00:00",
+    "event_type": "search",
+    "product_id": "P0036",
+    "anonymous_user_id": "U0008"
+  },
+  {
+    "event_id": "E0093",
+    "timestamp": "2026-01-04T20:00:00",
+    "event_type": "view",
+    "product_id": "P0037",
+    "anonymous_user_id": "U0008"
+  },
+  {
+    "event_id": "E0094",
+    "timestamp": "2026-01-04T21:00:00",
+    "event_type": "view",
+    "product_id": "P0094",
+    "anonymous_user_id": "U0012"
+  },
+  {
+    "event_id": "E0095",
+    "timestamp": "2026-01-04T22:00:00",
+    "event_type": "view",
+    "product_id": "P0096",
+    "anonymous_user_id": "U0043"
+  },
+  {
+    "event_id": "E0096",
+    "timestamp": "2026-01-04T23:00:00",
+    "event_type": "view",
+    "product_id": "P0003",
+    "anonymous_user_id": "U0020"
+  },
+  {
+    "event_id": "E0097",
+    "timestamp": "2026-01-05T00:00:00",
+    "event_type": "search",
+    "product_id": "P0059",
+    "anonymous_user_id": "U0022"
+  },
+  {
+    "event_id": "E0098",
+    "timestamp": "2026-01-05T01:00:00",
+    "event_type": "purchase",
+    "product_id": "P0075",
+    "anonymous_user_id": "U0032"
+  },
+  {
+    "event_id": "E0099",
+    "timestamp": "2026-01-05T02:00:00",
+    "event_type": "search",
+    "product_id": "P0041",
+    "anonymous_user_id": "U0043"
+  },
+  {
+    "event_id": "E0100",
+    "timestamp": "2026-01-05T03:00:00",
+    "event_type": "purchase",
+    "product_id": "P0066",
+    "anonymous_user_id": "U0026"
+  }
+]
